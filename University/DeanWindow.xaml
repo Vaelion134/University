@@ -12,7 +12,7 @@
 <DockPanel>
 <WrapPanel DockPanel.Dock="Top"><TextBlock Text="Группа:"/>
 <ComboBox x:Name="GroupBox" Width="160" SelectionChanged="Group_Changed"/>
-<TextBlock Text="Двойной щелчок по оценке, чтобы изменить (2-5)"/></WrapPanel>
+</WrapPanel>
 <WrapPanel DockPanel.Dock="Bottom"><Button Content="Экспорт ведомости" Click="Export_Click" /></WrapPanel>
 <DataGrid x:Name="GradeGrid" IsReadOnly="False">
 <DataGrid.Columns>

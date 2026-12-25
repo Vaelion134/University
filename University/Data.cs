@@ -21,7 +21,6 @@ namespace University
             set { grades[subject] = Math.Clamp(value, 2, 5); Notify(); }
         }
 
-        // свойства для столбцов таблицы деканата
         public int Math1 { get => this[Data.Subjects[0]]; set => this[Data.Subjects[0]] = value; }
         public int Programming { get => this[Data.Subjects[1]]; set => this[Data.Subjects[1]] = value; }
         public int Databases { get => this[Data.Subjects[2]]; set => this[Data.Subjects[2]] = value; }
@@ -48,9 +47,9 @@ namespace University
         public static string[] Subjects = { "Математика", "Программирование", "Базы данных", "Английский" };
         public static List<Student> Students = new List<Student>
         {
-            new Student { FullName="Васильев Кирилл", Group="ИСП-31", Speciality="Информационные системы", Phone="+7 900 000-30-01" },
-            new Student { FullName="Григорьева Софья", Group="ИСП-31", Speciality="Информационные системы", Phone="+7 900 000-30-02" },
-            new Student { FullName="Дмитриев Егор", Group="ИСП-32", Speciality="Информационные системы", Phone="+7 900 000-30-03" }
+            new Student { FullName="Васильев Кирилл", Group="ИСП-31", Speciality="Информационные системы", Phone="+7 900 000-30-01", Math1=5, Programming=5, Databases=4, English=5 },
+            new Student { FullName="Григорьева Софья", Group="ИСП-31", Speciality="Информационные системы", Phone="+7 900 000-30-02", Math1=3, Programming=5, Databases=3, English=4 },
+            new Student { FullName="Дмитриев Егор", Group="ИСП-32", Speciality="Информационные системы", Phone="+7 900 000-30-03", Math1=4, Programming=5, Databases=4, English=2 }
         };
         public static List<Teacher> Teachers = new List<Teacher>
         {
